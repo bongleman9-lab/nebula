@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2","express-rate-limit":"^7.2.0"},"description":"NebulaBrowse — a secure, allowlist-controlled web proxy with a browser-like interface. Browse beyond.","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"nebula-browse","scripts":{"dev":"node server.js","start":"node server.js"},"version":"1.0.0"}
